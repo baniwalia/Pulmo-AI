@@ -1,0 +1,152 @@
+ /* NAVBAR */
+
+.navbar{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:0 40px;
+height:70px;
+
+background:#0b0b0b;
+border-bottom:1px solid #00ff9c33;
+
+z-index:1000;
+
+box-sizing:border-box;
+
+}
+
+
+/* LOGO */
+
+.logo{
+
+font-size:22px;
+font-weight:bold;
+color:white;
+
+}
+
+.logo span{
+
+color:#00ff9c;
+text-shadow:0 0 10px #00ff9c;
+
+}
+
+
+/* LINKS */
+
+.nav-links{
+
+display:flex;
+align-items:center;
+list-style:none;
+gap:25px;
+
+margin:0;
+padding:0;
+
+}
+
+
+/* LINKS STYLE */
+
+.nav-links a{
+
+text-decoration:none;
+color:white;
+font-weight:500;
+position:relative;
+
+transition:0.3s;
+
+}
+
+
+/* HOVER EFFECT */
+
+.nav-links a::after{
+
+content:"";
+position:absolute;
+bottom:-5px;
+left:0;
+
+width:0%;
+height:2px;
+
+background:#00ff9c;
+
+transition:0.3s;
+
+}
+
+.nav-links a:hover::after{
+
+width:100%;
+
+}
+
+.nav-links a:hover{
+
+color:#00ff9c;
+
+}
+
+
+/* SIGNUP BUTTON */
+
+.signup-btn{
+
+padding:6px 14px;
+border:1px solid #00ff9c;
+border-radius:6px;
+
+}
+
+.signup-btn:hover{
+
+background:#00ff9c;
+color:black;
+box-shadow:0 0 12px #00ff9c;
+
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+.navbar{
+
+padding:0 20px;
+
+}
+
+.nav-links{
+
+gap:15px;
+
+}
+
+.logo{
+
+font-size:20px;
+
+}
+
+.signup-btn{
+
+padding:6px 10px;
+
+}
+
+}

@@ -1,0 +1,366 @@
+.about-page{
+background:#0b0b0b;
+color:white;
+padding-top:100px;
+ 
+}
+
+/* HERO */
+
+.about-hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px;
+flex-wrap:wrap;
+}
+
+.hero-left{
+max-width:500px;
+}
+
+.tagline{
+color:#00ff9c;
+margin:10px 0;
+}
+
+.hero-img{
+width:300px;
+height:250px;
+border:1px dashed #00ff9c;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* SECTIONS */
+
+.about-section{
+padding:80px;
+}
+
+.center{
+text-align:center;
+max-width:800px;
+margin:auto;
+}
+
+/* GRID */
+
+.about-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+/* CARD */
+
+.about-card{
+background:#111;
+padding:25px;
+border-radius:12px;
+border:1px solid #00ff9c33;
+transition:0.3s;
+}
+
+.about-card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 20px #00ff9c44;
+}
+
+/* SPLIT */
+
+.split{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.tech-img{
+width:300px;
+height:200px;
+border:1px dashed #00ff9c;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* TEAM */
+
+.team-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.team-card{
+background:#111;
+padding:20px;
+border-radius:12px;
+text-align:center;
+border:1px solid #00ff9c33;
+transition:0.3s;
+}
+
+.team-card:hover{
+transform:translateY(-6px);
+box-shadow:0 0 20px #00ff9c44;
+}
+
+.team-img{
+height:150px;
+background:#1c1c1c;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* RESEARCH */
+
+.research-highlight{
+color:#00ff9c;
+margin-top:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.about-hero{
+flex-direction:column;
+text-align:center;
+}
+
+.split{
+flex-direction:column;
+}
+
+}
+/* ========================= */
+/* FIXED PROBLEM & SOLUTION */
+/* ========================= */
+
+/* Target ONLY these sections */
+.problem-section h2,
+.solution-section h2{
+color:#00ff9c;
+font-size:30px;
+margin-bottom:20px;
+font-weight:600;
+}
+
+/* Text */
+
+.problem-section p,
+.solution-section p{
+color:#cfcfcf;
+line-height:1.7;
+margin-bottom:15px;
+}
+
+/* Lists */
+
+.problem-section ul,
+.solution-section ul{
+margin-top:15px;
+padding-left:20px;
+}
+
+.problem-section li,
+.solution-section li{
+color:#e0e0e0;
+margin-bottom:10px;
+}
+
+/* Green bullets */
+
+.problem-section li::marker,
+.solution-section li::marker{
+color:#00ff9c;
+}
+
+/* Layout ONLY for these sections */
+
+.problem-section .split,
+.solution-section .split{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+/* Reverse */
+
+.solution-section.reverse{
+flex-direction:row-reverse;
+}
+
+/* Image box */
+
+.problem-section .section-img,
+.solution-section .section-img{
+width:300px;
+height:220px;
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:#111;
+border-radius:12px;
+border:1px solid #00ff9c33;
+
+box-shadow:0 0 15px #00ff9c22;
+transition:0.3s;
+}
+
+.problem-section .section-img:hover,
+.solution-section .section-img:hover{
+transform:scale(1.03);
+box-shadow:0 0 25px #00ff9c55;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.problem-section .split,
+.solution-section .split{
+flex-direction:column;
+text-align:center;
+}
+
+.solution-section.reverse{
+flex-direction:column;
+}
+
+}
+/* ========================= */
+/* GLOBAL TEXT IMPROVEMENT */
+/* ========================= */
+
+.about-section h2{
+color:#00ff9c;
+font-size:36px;   /* BIGGER */
+font-weight:700;
+margin-bottom:20px;
+}
+
+.about-section p{
+font-size:18px;   /* BIGGER TEXT */
+line-height:1.8;
+color:#d4d4d4;
+}
+
+.about-section li{
+font-size:17px;
+margin-bottom:10px;
+}
+
+/* ========================= */
+/* SPLIT LAYOUT FIX */
+/* ========================= */
+
+.split{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:60px;
+flex-wrap:wrap;
+}
+
+/* Reverse for problem */
+
+.reverse{
+flex-direction:row-reverse;
+}
+
+/* ========================= */
+/* IMAGE BOX */
+/* ========================= */
+
+.section-img{
+width:320px;
+height:240px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:#111;
+border-radius:14px;
+
+border:1px solid rgba(0,255,156,0.3);
+
+box-shadow:0 0 25px rgba(0,255,156,0.15);
+
+transition:0.3s;
+}
+
+.section-img:hover{
+transform:scale(1.05);
+box-shadow:0 0 35px rgba(0,255,156,0.5);
+}
+
+/* ========================= */
+/* SECTION SPACING */
+/* ========================= */
+
+.about-section{
+padding:100px 80px;
+}
+
+/* ========================= */
+/* SPECIAL GREEN HEADINGS */
+/* ========================= */
+
+.about-section.center h2,
+.about-section h2{
+color:#00ff9c;
+}
+
+/* ========================= */
+/* TEAM + WHY + MISSION */
+/* ========================= */
+
+.team-card h3{
+font-size:20px;
+font-weight:600;
+}
+
+.about-card h3{
+font-size:20px;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:768px){
+
+.split{
+flex-direction:column;
+text-align:center;
+}
+
+.reverse{
+flex-direction:column;
+}
+
+.section-img{
+width:100%;
+height:200px;
+}
+
+.about-section{
+padding:70px 20px;
+}
+
+.about-section h2{
+font-size:28px;
+}
+
+}
